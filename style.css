@@ -1,0 +1,35 @@
+body {
+    background-color: blueviolet;
+  
+}  
+.cut {
+    background-color: brown;
+    width: 500px;
+    height: 650px;
+    margin: 20px;
+    background-position: center;
+    background-size: cover;
+    background-image: url(v1.jpg);
+    position: relative;    
+    
+
+}
+.year{
+    color: aliceblue;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    position: absolute;
+    top: 90px;
+    left: 90px;
+}
+.my{
+    color: aliceblue;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    top: 30px;
+    left: 40px;
+    position: absolute;
+
+}
