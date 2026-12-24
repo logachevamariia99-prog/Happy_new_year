@@ -1,5 +1,7 @@
 body {
     background-color: blueviolet;
+    display: flex;
+    justify-content: center;
   
 }  
 .cut {
@@ -10,7 +12,10 @@ body {
     background-position: center;
     background-size: cover;
     background-image: url(v1.jpg);
-    position: relative;    
+    position: relative;
+    animation: appearance 2s;
+    overflow: hidden;
+
     
 
 }
@@ -32,4 +37,72 @@ body {
     left: 40px;
     position: absolute;
 
+}
+.beautifull{
+    color: aliceblue;
+    top: 180px;
+    left: 130px;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.merry{
+    position: absolute;
+    top: 250px;
+    left: 170px;
+
+}
+.cut span{
+    display: inline-block;
+    height: 30px;
+    width: 25px;
+    background-color: rgb(95, 64, 64);
+    color: beige;
+    text-align: center;
+    font-size: 22px;
+    box-shadow: 2px 2px 4px black;
+}
+.Christmas{
+    position: absolute;
+    top: 290px;
+    left: 170px;
+
+}
+@keyframes appearance{
+    from {opacity: 0;}
+    to {opacity: 1;}   
+}
+.cut span:hover {
+    background-color: rgb(125, 5, 53);
+    transform: scale(1.2);
+}
+.snow {
+    position: absolute;
+    top: -30px;
+
+    color: white;
+    font-size: 24px;
+
+    animation: snowfall 5s linear infinite;
+}
+.snow1 {
+    left: 50px;
+}
+
+.snow2 {
+    left: 250px;
+    animation-delay: 1s;
+}
+
+.snow3 {
+    left: 450px;
+    animation-delay: 3s;
+}
+@keyframes snowfall {
+    from {
+        top: -30px;
+    }
+
+    to {
+        top: 760px;
+    }
 }
